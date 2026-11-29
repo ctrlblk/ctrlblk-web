@@ -6,7 +6,7 @@
 	<div class="m-5 space-y-5 text-left">
 		<Heading tag="h1" customSize="text-2xl font-semibold">CtrlBlk Privacy Policy</Heading>
 
-		<Heading tag="h2" customSize="text-lg font-semibold">Effective Date: April 2024</Heading>
+		<Heading tag="h2" customSize="text-lg font-semibold">Effective Date: November 2026</Heading>
 
 		<P
 			>At CtrlBlock, we are committed to maintaining the trust and confidence of our users. This
@@ -26,24 +26,50 @@
 		</List>
 		<Heading tag="h3" customSize="text-sm font-semibold">When Using CtrlBlock Normally:</Heading>
 		<List class="px-10" position="outside">
-			<Li>We do not collect any personal information.</Li>
+			<Li
+				>Since version 0.6.0, CtrlBlock makes no requests to CtrlBlock servers. We do not collect
+				any personal information through it.</Li
+			>
+			<Li
+				>Earlier versions let you upload an ad report, with the reported page's URL, a screenshot,
+				your CtrlBlock settings and browser details. We removed that feature in version 0.6.0, and
+				on November 29, 2026 we deleted all ad reports submitted through it, including the copies
+				published as issues in our GitHub repositories.</Li
+			>
+		</List>
+		<Heading tag="h3" customSize="text-sm font-semibold">When Using Our Contact Form:</Heading>
+		<List class="px-10" position="outside">
+			<Li
+				>Your name, email address, subject and message. We send them to ourselves by email through <A
+					href="https://www.mailchannels.com/privacy-policy/">MailChannels</A
+				> so we can answer you.</Li
+			>
+			<Li
+				>If the email can't be sent, the message, with your name and email address, is written to
+				our server log so we can find the error.</Li
+			>
+			<Li
+				>To check that you are human, the form uses <A
+					href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare Turnstile</A
+				>. When you open the page with this form, it loads Turnstile from Cloudflare, which collects
+				information from your browser, and we send Cloudflare your IP address to verify the check.</Li
+			>
 		</List>
 		<Heading tag="h3" customSize="text-sm font-semibold"
-			>When Uploading an AdReport Using CtrlBlock:</Heading
+			>When Recommending CtrlBlock to a Friend:</Heading
 		>
 		<List class="px-10" position="outside">
-			<Li>IP Address: To prevent abuse and ensure system security.</Li>
 			<Li
-				>Data of the Reported Page: Including URL, date and time of the report, and a screenshot to
-				help us understand and address the issue.</Li
+				>Your name, your message and your friend's email address. <A
+					href="https://www.mailchannels.com/privacy-policy/">MailChannels</A
+				> sends your friend one email with your name, your message and a link to CtrlBlock. We use the
+				address only for that email and don't store it.</Li
 			>
 			<Li
-				>Configuration Details: Including enabled rulesets, exceptions, and whether AutoReload is
-				true or false.</Li
-			>
-			<Li
-				>Meta Information: Browser name, browser version, operating system, user agent type, and
-				CtrlBlock version to help us diagnose and resolve any issues.</Li
+				>To check that you are human, the form uses <A
+					href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare Turnstile</A
+				>. When you open the page with this form, it loads Turnstile from Cloudflare, which collects
+				information from your browser, and we send Cloudflare your IP address to verify the check.</Li
 			>
 		</List>
 		<Heading tag="h2" customSize="text-lg font-semibold">How We Use Your Information</Heading>
@@ -53,7 +79,7 @@
 			<Li
 				>Understand how users interact with our website and software to enhance user experience.</Li
 			>
-			<Li>Investigate and address issues reported by users.</Li>
+			<Li>Answer the messages you send us, and send the recommendations you ask us to send.</Li>
 			<Li>Ensure the security of our services and prevent fraudulent use.</Li>
 		</List>
 		<Heading tag="h2" customSize="text-lg font-semibold">Your Rights</Heading>
