@@ -1,6 +1,7 @@
 import { fail } from '@sveltejs/kit';
 
 import { turnstileVerify } from '$lib/turnstile.js';
+import { sendEmail } from '$lib/mailchannels.js';
 
 import { CWS_DOWNLOAD_URL, RECOMMEND_EMAIL } from '$lib/consts.js';
 
@@ -58,13 +59,11 @@ export const actions = {
 			]
 		};
 
-		let result = await fetch('https://api.mailchannels.net/tx/v1/send', {
-			method: 'POST',
-			headers: {
-				'content-type': 'application/json'
-			},
-			body: JSON.stringify(body)
-		});
+		let result = await sendEmail(body);
+
+		if (result === null) {
+			return fail(500, 'Internal Server Error');
+		}
 
 		if (!result.ok) {
 			console.log('fetch result', result.status, result.statusText, await result.text());

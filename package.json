@@ -2,17 +2,19 @@
 	"name": "ctrlblk-web",
 	"version": "0.0.1",
 	"private": true,
+	"engines": {
+		"node": "24.x"
+	},
 	"scripts": {
 		"dev": "vite dev",
-		"build": "vite build --mode $(if [ \"$CF_PAGES_BRANCH\" = \"release\" ]; then echo \"release\"; else echo \"development\"; fi)",
+		"build": "vite build --mode $(if [ \"$VERCEL_ENV\" = \"production\" ]; then echo \"release\"; else echo \"development\"; fi)",
 		"preview": "vite preview",
 		"lint": "prettier --check . && eslint .",
 		"format": "prettier --write ."
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-auto": "^3.0.0",
-		"@sveltejs/adapter-cloudflare": "^4.1.0",
-		"@sveltejs/kit": "^2.0.0",
+		"@sveltejs/adapter-vercel": "^6.3.5",
+		"@sveltejs/kit": "^2.70.4",
 		"@sveltejs/vite-plugin-svelte": "^3.0.0",
 		"@types/eslint": "8.56.0",
 		"autoprefixer": "^10.4.16",

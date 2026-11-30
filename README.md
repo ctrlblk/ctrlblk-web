@@ -9,6 +9,8 @@ Prerequisites:
 - [nodejs](https://nodejs.org/en) 24.22.3, as pinned in [`.node-version`](.node-version)
 - [npm](https://www.npmjs.com/), the version bundled with that Node.js release
 
+`package.json` asks for Node.js `24.x` in `engines`. Under another major version npm warns (`EBADENGINE`) but installs and builds anyway.
+
 To run CtrlBlk Web locally:
 
 ```
@@ -27,20 +29,24 @@ $ cd ctrblk
 $ npm install
 $ cp .env.example .env
 $ npm run build
-$ ls .svelte-kit/output
+$ ls .vercel/output
 ```
 
-Output is placed under `.svelte-kit`.
+Output is placed under `.vercel/output`, in Vercel's Build Output format.
 
-The build needs `PUBLIC_TURNSTILE_SITE_KEY` and `PRIVATE_TURNSTILE_SECRET_KEY`. [`.env.example`](.env.example) holds Cloudflare's Turnstile test keys for local use, and the Cloudflare Pages project sets the real ones.
+The build needs `PUBLIC_TURNSTILE_SITE_KEY` and `PRIVATE_TURNSTILE_SECRET_KEY`. [`.env.example`](.env.example) holds Cloudflare's Turnstile test keys for local use, and the Vercel project sets the real ones.
 
-### Cloudflare
+### Vercel
 
-CtrlBlk Web is designed to be hosted on cloudflare pages. Follow the guide below to deploy it to cloudflare pages:
+CtrlBlk Web is hosted on [Vercel](https://vercel.com), with [`@sveltejs/adapter-vercel`](https://svelte.dev/docs/kit/adapter-vercel).
 
-[Deploy via the Cloudflare dashboard](https://developers.cloudflare.com/pages/framework-guides/deploy-a-svelte-site/#deploy-via-the-cloudflare-dashboard)
-
-The Cloudflare Pages build uses the Node.js version in [`.node-version`](.node-version). Don't set `NODE_VERSION` in the Pages project's variables, because it would override that file.
+- **Project:** import the GitHub repo as a Vercel project. The framework preset is SvelteKit, and the build command is `npm run build`.
+- **Production deploys from `main`.** The project's production branch is `main`: merging to `main` deploys production, and every other branch gets a preview deployment.
+- **Release mode:** `npm run build` builds in `release` mode when `VERCEL_ENV` is `production`, and in `development` mode otherwise (previews and local builds). Development mode shows the development banner, uses `ctrlblk.dev` email addresses and blocks crawlers in `robots.txt`. `VERCEL_ENV` is only set during the build when "Automatically expose System Environment Variables" is on in the project settings. Without it, production builds in development mode.
+- **Environment variables:**
+  - `PUBLIC_TURNSTILE_SITE_KEY` and `PRIVATE_TURNSTILE_SECRET_KEY`, read at build time. The Preview environment uses Turnstile's test keys, as in [`.env.example`](.env.example).
+  - `PRIVATE_MAILCHANNELS_API_KEY`, read at runtime. The contact and recommend forms send email through MailChannels with this key. MailChannels also needs its Domain Lockdown TXT record on each sending domain.
+- **Node.js:** Vercel builds with the major version in `engines.node` in `package.json` (`24.x`), not with [`.node-version`](.node-version). Don't override it in the project settings. The functions run on `nodejs24.x`, set in [`svelte.config.js`](svelte.config.js). Keep the three in step when moving to a new major version.
 
 ## About
 
