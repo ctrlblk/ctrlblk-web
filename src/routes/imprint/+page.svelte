@@ -3,9 +3,7 @@
 </script>
 
 <div class="container mx-auto my-5 w-6/12 space-y-8">
-	<Heading tag="h1" class="mb-4" customSize="text-2xl font-extrabold  md:text-3xl lg:text-4xl"
-		>Imprint</Heading
-	>
+	<Heading tag="h1" class="text-2xl font-extrabold md:text-3xl lg:text-4xl">Imprint</Heading>
 
 	<div>
 		<p>Winsley von Spee</p>
@@ -16,7 +14,9 @@
 
 	<p>
 		To contact us, please use our <A href="/contact">Contact Page</A> or send an email to <A
-			href="mailto:info@ctrlblk.com">info@ctrlblk.com</A
+			href="mailto:info@ctrlblk.com"
 		>
+			info@ctrlblk.com
+		</A>
 	</p>
 </div>

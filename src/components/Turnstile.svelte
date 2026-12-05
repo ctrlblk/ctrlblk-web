@@ -2,9 +2,9 @@
 	/* global turnstile */
 	import { onMount, onDestroy } from 'svelte';
 
-	import { PUBLIC_TURNSTILE_SITE_KEY } from '$env/static/public';
+	import { PUBLIC_TURNSTILE_SITE_KEY } from '$app/env/public';
 
-	export let callback;
+	let { callback } = $props();
 
 	let turnstileWidgetId = '';
 

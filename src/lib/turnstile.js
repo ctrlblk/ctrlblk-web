@@ -1,4 +1,4 @@
-import { PRIVATE_TURNSTILE_SECRET_KEY } from '$env/static/private';
+import { PRIVATE_TURNSTILE_SECRET_KEY } from '$app/env/private';
 
 const TURNSTILE_VERIFY_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
 

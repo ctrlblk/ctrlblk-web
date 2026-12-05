@@ -1,4 +1,4 @@
-import { env } from '$env/dynamic/private';
+import { PRIVATE_MAILCHANNELS_API_KEY } from '$app/env/private';
 
 const MAILCHANNELS_SEND_URL = 'https://api.mailchannels.net/tx/v1/send';
 
@@ -9,7 +9,7 @@ const MAILCHANNELS_SEND_URL = 'https://api.mailchannels.net/tx/v1/send';
  * when `PRIVATE_MAILCHANNELS_API_KEY` is not set.
  */
 export async function sendEmail(body) {
-	const apiKey = env.PRIVATE_MAILCHANNELS_API_KEY;
+	const apiKey = PRIVATE_MAILCHANNELS_API_KEY;
 
 	if (!apiKey) {
 		console.log('PRIVATE_MAILCHANNELS_API_KEY is not set');

@@ -1,6 +1,6 @@
 <script>
 	// available sizes: sm, md, lg
-	export let size = 'lg';
+	let { size = 'lg' } = $props();
 
 	const sizes = {
 		sm: 'w-4 h-4',

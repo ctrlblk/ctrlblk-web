@@ -1,12 +1,12 @@
-<script>
-	import { Section, HeroHeader } from 'flowbite-svelte-blocks';
-</script>
-
 <div class="col-span-9">
-	<Section class="section">
-		<HeroHeader>
-			<svelte:fragment slot="h1">About</svelte:fragment>
-			<svelte:fragment slot="paragraph">...</svelte:fragment>
-		</HeroHeader>
-	</Section>
+	<section class="relative">
+		<div class="mx-auto max-w-screen-xl px-4 py-8 lg:px-6">
+			<h1
+				class="mb-4 text-4xl leading-none font-extrabold tracking-tight text-gray-900 dark:text-white"
+			>
+				About
+			</h1>
+			<p class="mb-8 text-lg font-normal text-gray-500 dark:text-gray-400">...</p>
+		</div>
+	</section>
 </div>
