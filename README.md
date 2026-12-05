@@ -45,7 +45,7 @@ CtrlBlk Web is hosted on [Vercel](https://vercel.com), with [`@sveltejs/adapter-
 - **Release mode:** `npm run build` builds in `release` mode when `VERCEL_ENV` is `production`, and in `development` mode otherwise (previews and local builds). Development mode shows the development banner, uses `ctrlblk.dev` email addresses and blocks crawlers in `robots.txt`. `VERCEL_ENV` is only set during the build when "Automatically expose System Environment Variables" is on in the project settings. Without it, production builds in development mode.
 - **Environment variables:**
   - `PUBLIC_TURNSTILE_SITE_KEY` and `PRIVATE_TURNSTILE_SECRET_KEY`, read at build time. The Preview environment uses Turnstile's test keys, as in [`.env.example`](.env.example).
-  - `PRIVATE_MAILCHANNELS_API_KEY`, read at runtime. The contact and recommend forms send email through MailChannels with this key. MailChannels also needs its Domain Lockdown TXT record on each sending domain.
+  - `PRIVATE_MAILCHANNELS_API_KEY`, read at runtime. The contact form sends email through MailChannels with this key. MailChannels also needs its Domain Lockdown TXT record on each sending domain.
 - **Node.js:** Vercel builds with the major version in `engines.node` in `package.json` (`24.x`), not with [`.node-version`](.node-version). Don't override it in the project settings. The functions run on `nodejs24.x`, set in [`svelte.config.js`](svelte.config.js). Keep the three in step when moving to a new major version.
 
 ## About

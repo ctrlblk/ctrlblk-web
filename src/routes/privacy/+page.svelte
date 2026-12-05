@@ -6,7 +6,7 @@
 	<div class="m-5 space-y-5 text-left">
 		<Heading tag="h1" customSize="text-2xl font-semibold">CtrlBlk Privacy Policy</Heading>
 
-		<Heading tag="h2" customSize="text-lg font-semibold">Effective Date: November 2026</Heading>
+		<Heading tag="h2" customSize="text-lg font-semibold">Effective Date: December 2026</Heading>
 
 		<P
 			>At CtrlBlock, we are committed to maintaining the trust and confidence of our users. This
@@ -55,23 +55,6 @@
 				information from your browser, and we send Cloudflare your IP address to verify the check.</Li
 			>
 		</List>
-		<Heading tag="h3" customSize="text-sm font-semibold"
-			>When Recommending CtrlBlock to a Friend:</Heading
-		>
-		<List class="px-10" position="outside">
-			<Li
-				>Your name, your message and your friend's email address. <A
-					href="https://www.mailchannels.com/privacy-policy/">MailChannels</A
-				> sends your friend one email with your name, your message and a link to CtrlBlock. We use the
-				address only for that email and don't store it.</Li
-			>
-			<Li
-				>To check that you are human, the form uses <A
-					href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare Turnstile</A
-				>. When you open the page with this form, it loads Turnstile from Cloudflare, which collects
-				information from your browser, and we send Cloudflare your IP address to verify the check.</Li
-			>
-		</List>
 		<Heading tag="h2" customSize="text-lg font-semibold">How We Use Your Information</Heading>
 		<P>We use the information we collect to:</P>
 		<List class="px-10" position="outside">
@@ -79,7 +62,7 @@
 			<Li
 				>Understand how users interact with our website and software to enhance user experience.</Li
 			>
-			<Li>Answer the messages you send us, and send the recommendations you ask us to send.</Li>
+			<Li>Answer the messages you send us.</Li>
 			<Li>Ensure the security of our services and prevent fraudulent use.</Li>
 		</List>
 		<Heading tag="h2" customSize="text-lg font-semibold">Your Rights</Heading>
