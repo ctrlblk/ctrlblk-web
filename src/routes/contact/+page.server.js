@@ -1,9 +1,9 @@
 import { fail } from '@sveltejs/kit';
 
-import { turnstileVerify } from '$lib/turnstile.js';
-import { sendEmail } from '$lib/mailchannels.js';
+import { turnstileVerify } from '#lib/turnstile.js';
+import { sendEmail } from '#lib/mailchannels.js';
 
-import { SUPPORT_EMAIL } from '$lib/consts.js';
+import { SUPPORT_EMAIL } from '#lib/consts.js';
 
 export const actions = {
 	default: async ({ request, getClientAddress }) => {

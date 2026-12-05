@@ -1,0 +1,46 @@
+/* Write your global styles here */
+
+@import 'tailwindcss';
+
+@plugin 'flowbite/plugin';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../node_modules/flowbite-svelte/dist';
+@source '../node_modules/flowbite-svelte-icons/dist';
+
+@theme {
+	/* zinc */
+	--color-primary-50: #fafafa;
+	--color-primary-100: #f4f4f5;
+	--color-primary-200: #e4e4e7;
+	--color-primary-300: #d4d4d8;
+	--color-primary-400: #a1a1aa;
+	--color-primary-500: #71717a;
+	--color-primary-600: #52525b;
+	--color-primary-700: #3f3f46;
+	--color-primary-800: #27272a;
+	--color-primary-900: #18181b;
+}
+
+/* Defaults of Tailwind CSS 3 and flowbite 2 that Tailwind CSS 4 and flowbite 4 changed. They keep the pages looking as before. */
+@layer base {
+	*,
+	::after,
+	::before,
+	::backdrop,
+	::file-selector-button {
+		border-color: var(--color-gray-200, currentcolor);
+	}
+
+	/* html raises the specificity above the flowbite plugin's own placeholder colour. */
+	html input::placeholder,
+	html textarea::placeholder {
+		color: var(--color-gray-500);
+	}
+
+	button:not(:disabled),
+	[role='button']:not(:disabled) {
+		cursor: pointer;
+	}
+}
